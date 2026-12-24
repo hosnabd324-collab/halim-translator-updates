@@ -1,0 +1,20 @@
+{
+  "firebase_db_url": "",
+  "notice_on": false,
+  "notice": "",
+  "ad_on": false,
+  "banner_text": "",
+  "banner_link": "",
+  "ad_code": "",
+  "popup_on": false,
+  "popup_every_time": false,
+  "popup_id": "1",
+  "popup_title": "",
+  "popup_message": "",
+  "popup_video_url": "",
+  "popup_image_url": "",
+  "popup_link": "",
+  "popup_button_text": "",
+  "extra_words": [],
+  "features": {}
+}
